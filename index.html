@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Number Guesser</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./number-guesser.js" defer></script>
+  </head>
+  <body>
+    <h1>Welcome to the number guesser</h1>
+    <p>Enter a number between 0 and 10</p>
+    <form action="" id="guess-form">
+      <label for="user-number">Enter your number below:</label>
+      <div class="user-guess">
+        <input
+          type="number"
+          name="user-number"
+          id="user-number"
+          placeholder="0"
+        />
+      </div>
+      <button type="submit">Submit Guess</button>
+    </form>
+    <p id="result"></p>
+  </body>
+</html>
